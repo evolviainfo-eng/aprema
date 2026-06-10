@@ -260,42 +260,20 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 .trust-item span { color: var(--ink-soft); font-size: 0.95rem; }
 
-/* ---------- Procesas ---------- */
-.process {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  counter-reset: step;
+/* ---------- Paslaugos ---------- */
+.services-grid {
   display: grid;
   gap: 0;
-  max-width: 760px;
 }
 
-.process-step {
-  counter-increment: step;
-  position: relative;
-  padding: 1.75rem 0 1.75rem 4.5rem;
+.service {
+  padding: 1.75rem 0;
   border-top: 1px solid var(--line);
 }
-.process-step:last-child { border-bottom: 1px solid var(--line); }
+.service:last-child { border-bottom: 1px solid var(--line); }
 
-.process-step::before {
-  content: counter(step);
-  position: absolute;
-  left: 0;
-  top: 1.6rem;
-  width: 2.6rem;
-  height: 2.6rem;
-  display: grid;
-  place-items: center;
-  border-radius: 50%;
-  background: var(--accent);
-  color: #fff;
-  font-weight: 800;
-  font-size: 1.05rem;
-}
-
-.process-step p { color: var(--ink-soft); margin: 0; max-width: 58ch; }
+.service h3 { margin-bottom: 0.35em; }
+.service p { color: var(--ink-soft); margin: 0; max-width: 58ch; }
 
 /* ---------- Galerija ---------- */
 .gallery-grid {
@@ -506,6 +484,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
    ============================================ */
 @media (min-width: 640px) {
   .trust-row { grid-template-columns: repeat(3, 1fr); }
+  .services-grid { grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+  .service { border-top: 1px solid var(--line); border-bottom: none; padding: 1.75rem 0 0; }
+  .service:last-child { border-bottom: none; }
   .gallery-grid { grid-template-columns: repeat(2, 1fr); }
   .quotes { grid-template-columns: repeat(3, 1fr); }
   .quotes .quote:nth-child(2) { margin-top: 1.5rem; } /* lengvas asimetrijos poslinkis */
