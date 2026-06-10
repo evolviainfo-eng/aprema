@@ -16,10 +16,10 @@ sitemap.xml     – svetainės žemėlapis
 
 ## Prieš paleidžiant gyvai
 
-1. **Portfolio nuotraukos.** Galerijoje ir hero sekcijoje dabar naudojami `picsum.photos` pakaitalai. Vietos pažymėtos `<!-- TODO -->` komentarais `index.html` faile – pakeiskite tikromis darbų nuotraukomis (įkelkite į `img/` ir atnaujinkite `src`).
-2. **Domenas.** `index.html`, `sitemap.xml` ir `robots.txt` failuose pakeiskite `https://aprema.lt/` į tikrą domeną.
-3. **OG paveikslėlis.** Įkelkite `img/og-cover.jpg` (1200x630) dalinimuisi soc. tinkluose.
-4. **Kontaktų forma.** Forma siunčia laiškus per [formsubmit.co](https://formsubmit.co) į `uabaprema@gmail.com`. Po pirmo pateikimo FormSubmit atsiųs patvirtinimo laišką – jį reikia patvirtinti vieną kartą.
+1. **Domenas.** `index.html`, `sitemap.xml` ir `robots.txt` failuose pakeiskite `https://aprema.lt/` į tikrą domeną.
+2. **Kontaktų forma.** Forma siunčia laiškus per [formsubmit.co](https://formsubmit.co) į `uabaprema@gmail.com`. Po pirmo pateikimo FormSubmit atsiųs patvirtinimo laišką – jį reikia patvirtinti vieną kartą.
+
+Portfolio nuotraukos (`img/darbas-*.jpg`) ir OG paveikslėlis (`img/og-cover.jpg`, 1200x630) jau įkelti ir optimizuoti.
 
 ## Paleidimas lokaliai
 
