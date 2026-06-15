@@ -4,32 +4,35 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- SEO -->
-  <title>Aprema | Laiptinių dažymas ir remontas Šiauliuose</title>
-  <meta name="description" content="Patyrę meistrai dažo ir remontuoja laiptines Šiauliuose ir aplinkinėse savivaldybėse. Daugiau nei 8 metai patirties, visiems darbams suteikiama garantija. Nemokamas įvertinimas: (8-671) 19400.">
+  <!-- ===== SEO ===== -->
+  <title>Aprema – laiptinių dažymas ir remontas Šiauliuose | Garantija</title>
+  <meta name="description" content="Aprema – patyrę meistrai dažo ir remontuoja daugiabučių laiptines Šiauliuose ir aplinkinėse savivaldybėse. 8+ metų patirtis, garantija visiems darbams. Nemokamas įvertinimas: (8-671) 19400.">
+  <meta name="theme-color" content="#1f4fa3">
   <link rel="canonical" href="https://aprema.lt/">
 
-  <!-- Open Graph -->
+  <!-- ===== Open Graph ===== -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="lt_LT">
   <meta property="og:site_name" content="Aprema">
-  <meta property="og:title" content="Aprema | Laiptinių dažymas ir remontas Šiauliuose">
-  <meta property="og:description" content="Patyrę meistrai dažo ir remontuoja laiptines. Visiems darbams suteikiama garantija. Nemokamas įvertinimas.">
+  <meta property="og:title" content="Aprema – laiptinių dažymas ir remontas Šiauliuose">
+  <meta property="og:description" content="Patyrę meistrai dažo ir remontuoja laiptines. Garantija visiems darbams. Nemokamas įvertinimas.">
   <meta property="og:url" content="https://aprema.lt/">
   <meta property="og:image" content="https://aprema.lt/img/og-cover.jpg">
 
-  <!-- Favicon (tekstinis logotipas) -->
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 
+  <!-- Šriftas užkraunamas anksti, kad nemirgėtų tekstas -->
+  <link rel="preload" href="fonts/manrope-latin-ext-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/style.css">
 
-  <!-- Structured data: vietinis verslas -->
+  <!-- ===== Struktūriniai duomenys: vietinis verslas ===== -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "HousePainter",
     "name": "Aprema",
-    "description": "Laiptinių dažymo ir remonto darbai. Visiems darbams suteikiama garantija.",
+    "description": "Laiptinių dažymo ir remonto darbai Šiauliuose. Garantija visiems atliktiems darbams.",
+    "image": "https://aprema.lt/img/og-cover.jpg",
     "telephone": "+37067119400",
     "email": "uabaprema@gmail.com",
     "address": {
@@ -39,30 +42,42 @@
       "postalCode": "78007",
       "addressCountry": "LT"
     },
-    "areaServed": "Šiauliai",
-    "openingHours": "Mo-Su 00:00-24:00",
-    "url": "https://aprema.lt/"
+    "areaServed": ["Šiauliai", "Šiaulių rajonas"],
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "00:00",
+      "closes": "23:59"
+    },
+    "url": "https://aprema.lt/",
+    "priceRange": "€€"
   }
   </script>
 </head>
 <body>
 
-  <!-- ===== Antraštė / navigacija ===== -->
+  <!-- Praleisti į turinį (klaviatūra / ekrano skaitytuvai) -->
+  <a href="#turinys" class="skip-link">Pereiti prie turinio</a>
+
+  <!-- ===== Antraštė ===== -->
   <header class="site-header" id="virsus">
     <div class="container header-inner">
-      <a href="#virsus" class="logo" aria-label="Aprema, į puslapio pradžią">
+      <a href="#virsus" class="logo" aria-label="Aprema – į puslapio pradžią">
         Aprema<span class="logo-dot">.</span>
       </a>
 
       <nav class="site-nav" id="site-nav" aria-label="Pagrindinė navigacija">
         <a href="#paslaugos">Paslaugos</a>
+        <a href="#procesas">Kaip dirbame</a>
         <a href="#darbai">Darbai</a>
         <a href="#apie">Apie</a>
-        <a href="#duk">DUK</a>
+        <a href="#duk">D.U.K.</a>
         <a href="#kontaktai">Kontaktai</a>
       </nav>
 
-      <a href="tel:+37067119400" class="btn btn-primary header-cta">(8-671) 19400</a>
+      <a href="tel:+37067119400" class="btn btn-primary header-cta">
+        <span class="header-cta-label">Skambinti</span> (8-671) 19400
+      </a>
 
       <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Atidaryti meniu">
         <span></span><span></span><span></span>
@@ -70,81 +85,143 @@
     </div>
   </header>
 
-  <main>
+  <main id="turinys">
 
-    <!-- ===== Hero: kairėje tekstas, dešinėje nuotrauka ===== -->
+    <!-- ===== Hero ===== -->
     <section class="hero">
-      <div class="container hero-grid">
+      <img class="hero-bg" src="img/hero.jpg" alt="Dažytojas voleliu dažo šviesią sieną" width="2000" height="1333" fetchpriority="high">
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="container hero-inner">
         <div class="hero-copy">
-          <h1>Laiptinių dažymas ir remontas Šiauliuose</h1>
-          <p class="hero-sub">Patyrę meistrai atnaujins jūsų namo laiptinę nuo lubų iki turėklų. Visiems darbams suteikiame garantiją.</p>
+          <span class="eyebrow">Šiauliai &amp; aplinkinės savivaldybės</span>
+          <h1>Laiptinių dažymas ir&nbsp;remontas, kuriuo galima pasitikėti</h1>
+          <p class="hero-sub">Patyrę meistrai atnaujins jūsų daugiabučio laiptinę – nuo lubų iki turėklų. Visiems darbams suteikiame garantiją.</p>
           <div class="hero-actions">
-            <a href="tel:+37067119400" class="btn btn-primary">Paskambinti dabar</a>
-            <a href="#kontaktai" class="btn btn-ghost">Gauti pasiūlymą</a>
+            <a href="tel:+37067119400" class="btn btn-primary btn-lg">Paskambinti dabar</a>
+            <a href="#kontaktai" class="btn btn-ghost btn-lg">Gauti nemokamą įvertinimą</a>
           </div>
+          <ul class="hero-trust">
+            <li>8+ metų patirtis</li>
+            <li>Garantija darbams</li>
+            <li>Atsakome tą pačią dieną</li>
+          </ul>
         </div>
-        <figure class="hero-media">
-          <img src="img/darbas-4.jpg" alt="Šviežiai išdažyta daugiabučio namo laiptinė su atnaujintais turėklais" width="1100" height="1467" fetchpriority="high">
-        </figure>
       </div>
     </section>
 
-    <!-- ===== Pasitikėjimo juosta ===== -->
-    <section class="trust" aria-label="Faktai apie įmonę">
-      <div class="container trust-row">
-        <div class="trust-item">
-          <strong>8+ metai</strong>
-          <span>patirties laiptinių remonte</span>
+    <!-- ===== Statistikos juosta ===== -->
+    <section class="stats" aria-label="Faktai apie įmonę">
+      <div class="container stats-row">
+        <div class="stat">
+          <span class="stat-num"><span data-count="8">0</span><span class="stat-suffix">+</span></span>
+          <span class="stat-label">metų patirtis dažant laiptines</span>
         </div>
-        <div class="trust-item">
-          <strong>Garantija</strong>
-          <span>suteikiama visiems darbams</span>
+        <div class="stat">
+          <span class="stat-num"><span data-count="100">0</span><span class="stat-suffix">%</span></span>
+          <span class="stat-label">darbų su suteikiama garantija</span>
         </div>
-        <div class="trust-item">
-          <strong>Bet kada</strong>
-          <span>priimame skambučius ir užklausas</span>
+        <div class="stat">
+          <span class="stat-num">24/7</span>
+          <span class="stat-label">priimame skambučius ir užklausas</span>
         </div>
       </div>
     </section>
 
     <!-- ===== Paslaugos ===== -->
     <section class="services section" id="paslaugos">
-      <div class="container">
-        <h2>Paslaugos</h2>
-        <p class="section-lead">Atliekame laiptinių remonto ir dažymo darbus. Tikslią darbų apimtį ir kainą aptariame apžiūrėję jūsų laiptinę.</p>
-
-        <div class="services-grid">
-          <article class="service reveal">
-            <h3>Laiptinių dažymas</h3>
-            <p>Atnaujiname laiptinės vidų nuo lubų iki turėklų.</p>
-          </article>
-          <article class="service reveal">
-            <h3>Laiptinių remontas</h3>
-            <p>Sutvarkome paviršius ir paruošiame laiptinę dažymui.</p>
-          </article>
-          <article class="service reveal">
-            <h3>Garantija darbams</h3>
-            <p>Visiems atliktiems darbams suteikiame garantiją.</p>
-          </article>
+      <div class="container services-grid">
+        <div class="services-intro">
+          <span class="eyebrow">Ką atliekame</span>
+          <h2>Pilnas laiptinės atnaujinimas vienose rankose</h2>
+          <p class="section-lead">Pasirūpiname visu laiptinės atnaujinimu – nuo paviršių paruošimo iki paskutinio dažymo sluoksnio ir tvarkos po darbų. Tikslią apimtį ir kainą suderiname apžiūrėję laiptinę.</p>
+          <a href="#kontaktai" class="link-arrow">Užsisakyti apžiūrą <span aria-hidden="true">→</span></a>
         </div>
+
+        <ul class="services-list">
+          <li class="reveal">
+            <h3>Sienų ir lubų dažymas</h3>
+            <p>Kokybiški, atsparūs dažai laiptinės sienoms, luboms ir aikštelėms.</p>
+          </li>
+          <li class="reveal">
+            <h3>Tinko ir paviršių remontas</h3>
+            <p>Užtaisome plyšius, lyginame ir gruntuojame paviršius prieš dažymą.</p>
+          </li>
+          <li class="reveal">
+            <h3>Turėklų ir metalo atnaujinimas</h3>
+            <p>Nuvalome, paruošiame ir perdažome turėklus bei metalines detales.</p>
+          </li>
+          <li class="reveal">
+            <h3>Pakopų ir grindų tvarkymas</h3>
+            <p>Atnaujiname laiptų pakopas ir aikšteles, sutvarkome susidėvėjusias vietas.</p>
+          </li>
+          <li class="reveal">
+            <h3>Paruošiamieji darbai</h3>
+            <p>Uždengiame duris, langus ir grindis – aplinka lieka apsaugota.</p>
+          </li>
+          <li class="reveal">
+            <h3>Valymas po darbų</h3>
+            <p>Po remonto paliekame tvarkingą, švarią laiptinę, paruoštą naudoti.</p>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <!-- ===== Galerija ===== -->
+    <!-- ===== Procesas (signature) ===== -->
+    <section class="process section" id="procesas">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Kaip dirbame</span>
+          <h2>Aiškus kelias nuo skambučio iki švarios laiptinės</h2>
+        </div>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-num">01</span>
+            <h3>Skambutis ar užklausa</h3>
+            <p>Susisiekiate telefonu arba palikote užklausą – atsakome tą pačią dieną.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">02</span>
+            <h3>Apžiūra ir sąmata</h3>
+            <p>Apžiūrime laiptinę, aptariame apimtį ir pateikiame aiškią, fiksuotą kainą.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">03</span>
+            <h3>Darbai sutartu laiku</h3>
+            <p>Dirbame tvarkingai ir laikomės terminų, kasdien sutvarkome aplinką.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step-num">04</span>
+            <h3>Perdavimas su garantija</h3>
+            <p>Perduodame atnaujintą laiptinę ir suteikiame garantiją atliktiems darbams.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Darbai / galerija ===== -->
     <section class="gallery section" id="darbai">
       <div class="container">
-        <h2>Mūsų darbai</h2>
-        <p class="section-lead">Keletas pavyzdžių iš atnaujintų laiptinių Šiauliuose.</p>
+        <div class="section-head">
+          <span class="eyebrow">Mūsų darbai</span>
+          <h2>Atnaujintos laiptinės Šiauliuose</h2>
+          <p class="section-lead">Tikros nuotraukos iš mūsų atliktų laiptinių remonto ir dažymo darbų.</p>
+        </div>
       </div>
       <div class="container gallery-grid">
-        <figure class="gallery-item reveal">
-          <img src="img/darbas-1.jpg" alt="Atnaujinta laiptinė: šviežiai dažytos sienos, pilkos pakopos ir rudi turėklai" loading="lazy" width="1100" height="1467">
+        <figure class="gallery-item gallery-item--tall reveal">
+          <img src="img/darbas-1.jpg" alt="Atnaujinta laiptinė: šviežiai dažytos sienos, pilkos pakopos ir rudi turėklai" loading="lazy" width="1100" height="1466">
         </figure>
         <figure class="gallery-item reveal">
-          <img src="img/darbas-3.jpg" alt="Išdažyta laiptinė su atnaujintomis pakopomis, vaizdas iš viršaus" loading="lazy" width="1100" height="1467">
+          <img src="img/darbas-5.jpg" alt="Šviežiai išdažyta laiptinė su langais ir natūralia šviesa" loading="lazy" width="1100" height="1466">
         </figure>
         <figure class="gallery-item reveal">
-          <img src="img/darbas-5.jpg" alt="Suremontuota laiptinė su naujai dažytais turėklais ir šviežiomis sienomis" loading="lazy" width="1100" height="1467">
+          <img src="img/darbas-3.jpg" alt="Išdažyta laiptinė su atnaujintomis pakopomis, vaizdas iš viršaus" loading="lazy" width="1100" height="1466">
+        </figure>
+        <figure class="gallery-item reveal">
+          <img src="img/darbas-2.jpg" alt="Aprema atnaujinta laiptinė: išdažytos sienos ir sutvarkytos pakopos" loading="lazy" width="1100" height="1466">
+        </figure>
+        <figure class="gallery-item reveal">
+          <img src="img/darbas-4.jpg" alt="Suremontuota laiptinė su naujai dažytais turėklais ir šviežiomis sienomis" loading="lazy" width="1100" height="1466">
         </figure>
       </div>
     </section>
@@ -152,14 +229,38 @@
     <!-- ===== Apie mus ===== -->
     <section class="about section" id="apie">
       <div class="container about-grid">
-        <figure class="about-media reveal">
-          <img src="img/darbas-2.jpg" alt="Aprema atnaujinta laiptinė: išdažytos sienos ir sutvarkytos pakopos" loading="lazy" width="1100" height="1467">
-        </figure>
+        <div class="about-media reveal">
+          <img src="img/darbas-3.jpg" alt="Aprema meistrų atnaujinta daugiabučio laiptinė" loading="lazy" width="1100" height="1466">
+          <div class="about-badge" aria-hidden="true">
+            <strong>8+</strong>
+            <span>metų patirtis</span>
+          </div>
+        </div>
         <div class="about-copy">
-          <h2>Apie mus</h2>
-          <p>„Aprema" yra Šiauliuose dirbanti laiptinių remonto ir dažymo įmonė. Daugiau nei aštuonerius metus atnaujiname daugiabučių namų laiptines: nuo smulkių tinko pataisymų iki pilno laiptinės atnaujinimo.</p>
-          <p>Mūsų meistrų išsilavinimas įgytas Šiaulių universitete, o patirtis sukaupta šimtuose išdažytų laiptinių. Dirbame tvarkingai, laikomės sutartų terminų ir visada paliekame švarią aplinką.</p>
-          <p>Kiekvienam darbui suteikiame garantiją, nes pasitikime tuo, ką darome.</p>
+          <span class="eyebrow">Apie Apremą</span>
+          <h2>Vietiniai meistrai, kuriems rūpi rezultatas</h2>
+          <p class="about-lead">„Aprema" – Šiauliuose dirbanti laiptinių remonto ir dažymo įmonė. Daugiau nei aštuonerius metus atnaujiname daugiabučių laiptines: nuo smulkių tinko pataisymų iki pilno laiptinės atnaujinimo.</p>
+          <p>Įmonės meistrai mokslus baigė Šiaulių universitete, o praktinę patirtį sukaupė šimtuose išdažytų laiptinių. Dirbame tvarkingai, laikomės sutartų terminų ir visada paliekame švarią aplinką.</p>
+          <p>Kiekvienam darbui suteikiame garantiją – nes pasitikime tuo, ką darome.</p>
+          <ul class="about-points">
+            <li>Dirbame su bendrijomis, administratoriais ir privačiais užsakovais</li>
+            <li>Aiški, iš anksto suderinta kaina – be netikėtumų</li>
+            <li>Garantija visiems atliktiems darbams</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA juosta ===== -->
+    <section class="cta-band" aria-label="Susisiekite">
+      <img class="cta-bg" src="img/dazymas.jpg" alt="" aria-hidden="true" loading="lazy" width="1600" height="1067">
+      <div class="cta-scrim" aria-hidden="true"></div>
+      <div class="container cta-inner">
+        <h2>Planuojate atnaujinti laiptinę?</h2>
+        <p>Paskambinkite arba palikite užklausą – nemokamai apžiūrėsime ir pateiksime aiškią kainą.</p>
+        <div class="cta-actions">
+          <a href="tel:+37067119400" class="btn btn-primary btn-lg">Paskambinti (8-671) 19400</a>
+          <a href="#kontaktai" class="btn btn-ghost-light btn-lg">Parašyti užklausą</a>
         </div>
       </div>
     </section>
@@ -167,53 +268,62 @@
     <!-- ===== Atsiliepimai ===== -->
     <section class="testimonials section">
       <div class="container">
-        <h2>Klientų atsiliepimai</h2>
+        <div class="section-head">
+          <span class="eyebrow">Atsiliepimai</span>
+          <h2>Ką sako mūsų klientai</h2>
+        </div>
         <div class="quotes">
           <blockquote class="quote reveal">
-            <p>„Laiptinė atrodo kaip nauja. Meistrai dirbo tvarkingai, kasdien sutvarkydavo aplinką, gyventojai net nepajuto remonto."</p>
+            <p>Laiptinė atrodo kaip nauja. Meistrai dirbo tvarkingai, kasdien sutvarkydavo aplinką – gyventojai net nepajuto remonto.</p>
             <footer>Daugiabučio namo bendrija, Šiauliai</footer>
           </blockquote>
           <blockquote class="quote reveal">
-            <p>„Sąmata buvo aiški, kaina nepasikeitė nuo pradžios iki pabaigos. Darbai baigti net anksčiau nei žadėta."</p>
+            <p>Sąmata buvo aiški, kaina nuo pradžios iki pabaigos nepasikeitė. Darbai baigti net anksčiau nei žadėta.</p>
             <footer>Namo administratorius, Šiauliai</footer>
           </blockquote>
           <blockquote class="quote reveal">
-            <p>„Po metų pastebėjome smulkų defektą, atvažiavo ir sutvarkė be jokių klausimų. Garantija čia ne formalumas."</p>
+            <p>Po metų pastebėjome smulkų defektą – atvažiavo ir sutvarkė be jokių klausimų. Garantija čia ne formalumas.</p>
             <footer>Bendrijos pirmininkas, Šiaulių r.</footer>
           </blockquote>
         </div>
       </div>
     </section>
 
-    <!-- ===== DUK ===== -->
+    <!-- ===== D.U.K. ===== -->
     <section class="faq section" id="duk">
-      <div class="container faq-inner">
-        <h2>Dažniausi klausimai</h2>
+      <div class="container faq-grid">
+        <div class="faq-intro">
+          <span class="eyebrow">D.U.K.</span>
+          <h2>Dažniausiai užduodami klausimai</h2>
+          <p class="section-lead">Neradote atsakymo? Paskambinkite <a href="tel:+37067119400">(8-671) 19400</a> – mielai atsakysime.</p>
+        </div>
 
-        <details class="faq-item">
-          <summary>Kiek kainuoja laiptinės dažymas?</summary>
-          <p>Kaina priklauso nuo laiptinės dydžio, aukštų skaičiaus ir darbų apimties. Paskambinkite (8-671) 19400 arba palikite užklausą ir aptarsime jūsų laiptinę.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Kiek laiko trunka darbai?</summary>
-          <p>Priklauso nuo laiptinės dydžio ir darbų apimties. Terminą suderiname prieš pradedant darbus.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Ar dirbate su bendrijomis ir administratoriais?</summary>
-          <p>Taip, dirbame tiek su daugiabučių bendrijomis bei namų administratoriais, tiek su privačiais užsakovais.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Kokia garantija suteikiama darbams?</summary>
-          <p>Visiems atliktiems darbams suteikiame garantiją. Jei per garantinį laikotarpį atsirastų defektų dėl mūsų darbo kokybės, juos pašaliname nemokamai.</p>
-        </details>
-
-        <details class="faq-item">
-          <summary>Ar dirbate už Šiaulių ribų?</summary>
-          <p>Pagrindinė mūsų teritorija yra Šiauliai ir Šiaulių rajonas. Dėl darbų kitose savivaldybėse susisiekite, aptarsime individualiai.</p>
-        </details>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Kiek kainuoja laiptinės dažymas?</summary>
+            <div class="faq-body"><p>Kaina priklauso nuo laiptinės dydžio, aukštų skaičiaus ir darbų apimties. Paskambinkite arba palikite užklausą – apžiūrėję laiptinę pateiksime aiškią, fiksuotą kainą.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Kiek laiko trunka darbai?</summary>
+            <div class="faq-body"><p>Įprastai – nuo kelių dienų iki poros savaičių, priklausomai nuo laiptinės dydžio. Tikslų terminą suderiname prieš pradedant ir jo laikomės.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Ar dirbate su bendrijomis ir administratoriais?</summary>
+            <div class="faq-body"><p>Taip. Dirbame tiek su daugiabučių bendrijomis bei namų administratoriais, tiek su privačiais užsakovais. Pateikiame visus reikalingus dokumentus.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Kokia garantija suteikiama darbams?</summary>
+            <div class="faq-body"><p>Visiems atliktiems darbams suteikiame garantiją. Jei per garantinį laikotarpį atsirastų defektų dėl mūsų darbo kokybės, juos pašaliname nemokamai.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Ar gyventojai galės naudotis laiptine remonto metu?</summary>
+            <div class="faq-body"><p>Taip. Dirbame etapais ir tvarkingai, kasdien sutvarkome aplinką, kad laiptine būtų galima saugiai naudotis viso remonto metu.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Ar dirbate už Šiaulių ribų?</summary>
+            <div class="faq-body"><p>Pagrindinė teritorija – Šiauliai ir Šiaulių rajonas. Dėl darbų kitose savivaldybėse susisiekite, aptarsime individualiai.</p></div>
+          </details>
+        </div>
       </div>
     </section>
 
@@ -221,8 +331,9 @@
     <section class="contact section" id="kontaktai">
       <div class="container contact-grid">
         <div class="contact-info">
-          <h2>Susisiekite</h2>
-          <p>Paskambinkite arba palikite užklausą, atsakysime tą pačią dieną.</p>
+          <span class="eyebrow eyebrow--light">Susisiekite</span>
+          <h2>Gaukite nemokamą įvertinimą</h2>
+          <p class="contact-lead">Paskambinkite arba palikite užklausą – atsakysime tą pačią dieną.</p>
           <ul class="contact-list">
             <li>
               <span class="contact-label">Telefonas</span>
@@ -238,34 +349,37 @@
             </li>
             <li>
               <span class="contact-label">Darbo laikas</span>
-              <span>Skambučius priimame visada</span>
+              <span>Skambučius priimame visą parą</span>
             </li>
           </ul>
         </div>
 
-        <!-- Forma siunčiama per formsubmit.co į įmonės el. paštą, serverio nereikia -->
-        <form class="contact-form" action="https://formsubmit.co/uabaprema@gmail.com" method="POST">
+        <!-- Forma siunčiama per formsubmit.co – serverio nereikia -->
+        <form class="contact-form" id="uzklausa" action="https://formsubmit.co/uabaprema@gmail.com" method="POST">
           <input type="hidden" name="_subject" value="Nauja užklausa iš aprema.lt">
           <input type="hidden" name="_captcha" value="false">
-          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+          <input type="hidden" name="_template" value="table">
+          <!-- Anti-spam laukelis (paslėptas) -->
+          <input type="text" name="_honey" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
 
           <div class="form-field">
             <label for="f-name">Vardas</label>
-            <input type="text" id="f-name" name="vardas" required autocomplete="name">
+            <input type="text" id="f-name" name="Vardas" required autocomplete="name">
           </div>
 
           <div class="form-field">
             <label for="f-phone">Telefonas</label>
-            <input type="tel" id="f-phone" name="telefonas" required autocomplete="tel">
+            <input type="tel" id="f-phone" name="Telefonas" required autocomplete="tel" inputmode="tel">
           </div>
 
           <div class="form-field">
             <label for="f-msg">Žinutė</label>
-            <textarea id="f-msg" name="zinute" rows="4" required placeholder="Pvz.: penkių aukštų laiptinė Šiauliuose, reikia dažymo"></textarea>
+            <textarea id="f-msg" name="Žinutė" rows="4" required placeholder="Pvz.: penkių aukštų laiptinė Šiauliuose, reikia dažymo"></textarea>
             <small class="form-hint">Trumpai aprašykite laiptinę ir norimus darbus.</small>
           </div>
 
-          <button type="submit" class="btn btn-primary btn-block">Siųsti užklausą</button>
+          <button type="submit" class="btn btn-primary btn-block btn-lg">Siųsti užklausą</button>
+          <p class="form-note">Paspaudę „Siųsti" sutinkate, kad su jumis susisieksime dėl jūsų užklausos.</p>
         </form>
       </div>
     </section>
@@ -275,10 +389,35 @@
   <!-- ===== Poraštė ===== -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© <span id="metai">2026</span> UAB „Aprema". Laiptinių dažymas ir remontas, Šiauliai.</p>
-      <a href="tel:+37067119400">(8-671) 19400</a>
+      <div class="footer-brand">
+        <span class="logo logo--footer">Aprema<span class="logo-dot">.</span></span>
+        <p>Laiptinių dažymas ir remontas Šiauliuose. Garantija visiems darbams.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Poraštės navigacija">
+        <a href="#paslaugos">Paslaugos</a>
+        <a href="#darbai">Darbai</a>
+        <a href="#apie">Apie</a>
+        <a href="#duk">D.U.K.</a>
+        <a href="#kontaktai">Kontaktai</a>
+      </nav>
+      <div class="footer-contact">
+        <a href="tel:+37067119400">(8-671) 19400</a>
+        <a href="mailto:uabaprema@gmail.com">uabaprema@gmail.com</a>
+        <span>Korsako g., Šiauliai</span>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="metai">2026</span> UAB „Aprema". Visos teisės saugomos.</p>
     </div>
   </footer>
+
+  <!-- Plaukiojantis skambučio mygtukas (tik mobilus) -->
+  <a href="tel:+37067119400" class="fab-call" aria-label="Paskambinti (8-671) 19400">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>
+    </svg>
+    <span>Skambinti</span>
+  </a>
 
   <script src="js/main.js" defer></script>
 </body>
